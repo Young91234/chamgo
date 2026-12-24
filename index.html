@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>그림 참고첩</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'self';style-src 'self' 'unsafe-inline';img-src 'self' data: blob:;manifest-src 'self';worker-src 'self';connect-src 'self' https://api.dropboxapi.com https://content.dropboxapi.com;base-uri 'none';form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1d1d1d">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main id="app">
+  <section id="home">
+    <div id="pick" hidden><span>나란히 놓을 그림을 고르세요</span><button id="nopick">그만두기</button></div>
+    <div id="scroll">
+      <div id="head" hidden><b>모은 그림</b><button id="clear">모두 빼기</button></div>
+      <div id="grid"></div>
+      <div id="empty" hidden><p>이번 컷에 볼 그림을 모아 두는 곳입니다. 그림의 깃발을 누르면 여기로 옵니다.</p><button id="go">인물에서 고르기</button></div>
+      <button id="set">받아 두기·연결</button>
+    </div>
+    <div id="bar"><div id="who"></div><button id="all" aria-expanded="false">모두</button></div>
+    <nav id="nav"><button data-k="s">스탠딩</button><button data-k="f">표정</button><button data-k="c">컷씬 얼굴</button><button data-k="">모음<em id="cnt">0</em></button></nav>
+  </section>
+  <section id="view" hidden>
+    <div id="panes"></div>
+    <div id="strip"></div>
+    <div id="tools">
+      <button id="list"><svg viewBox="0 0 24 24"><path d="M4 6h5v5H4zM15 6h5v5h-5zM4 15h5v5H4zM15 15h5v5h-5z"/></svg>목록</button>
+      <button id="flip" title="반전 (F)"><svg viewBox="0 0 24 24"><path d="M12 3v18" stroke-dasharray="2 3"/><path d="M9 7v10H3z"/><path class="sol" d="M15 7v10h6z"/></svg>반전</button>
+      <button id="gray" title="흑백 (G)"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>흑백</button>
+      <button id="two" title="나란히 (D)"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="7.5" height="16" rx="1"/><rect class="sol" x="13.5" y="4" width="7.5" height="16" rx="1"/></svg>나란히</button>
+      <button id="keep" title="모으기 (S)"><svg viewBox="0 0 24 24"><path class="sol" d="M6 21V4h12l-3 4.5 3 4.5H6"/></svg>모으기</button>
+      <button id="wake"><svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M12 8v4l2.5 1.5"/></svg>안 꺼짐</button>
+    </div>
+  </section>
+  <section id="start" hidden></section>
+  <div id="shade" hidden><div id="sheet" role="dialog" aria-modal="true"></div></div>
+  <div id="toast" role="status" hidden></div>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
