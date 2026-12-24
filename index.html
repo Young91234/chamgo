@@ -17,13 +17,14 @@
   <section id="home">
     <div id="pick" hidden><span>나란히 놓을 그림을 고르세요</span><button id="nopick">그만두기</button></div>
     <div id="scroll">
-      <div id="head" hidden><b>모은 그림</b><button id="clear">모두 빼기</button></div>
+      <div id="head" hidden><b id="ttl">모은 그림</b><button id="clear">모두 빼기</button></div>
       <div id="grid"></div>
-      <div id="empty" hidden><p>이번 컷에 볼 그림을 모아 두는 곳입니다. 그림의 깃발을 누르면 여기로 옵니다.</p><button id="go">인물에서 고르기</button></div>
+      <p id="note" hidden></p>
+      <div id="empty" hidden><p id="why"></p><button id="go">인물에서 고르기</button></div>
       <button id="set">받아 두기·연결</button>
     </div>
     <div id="bar"><div id="who"></div><button id="all" aria-expanded="false">모두</button></div>
-    <nav id="nav"><button data-k="s">스탠딩</button><button data-k="f">표정</button><button data-k="c">컷씬 얼굴</button><button data-k="">모음<em id="cnt">0</em></button></nav>
+    <nav id="nav"><button data-k="s">스탠딩</button><button data-k="f">표정</button><button data-k="c">컷씬 얼굴</button><button data-k="m">내 그림</button><button data-k="">모음<em id="cnt">0</em></button></nav>
   </section>
   <section id="view" hidden>
     <div id="panes"></div>

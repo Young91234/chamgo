@@ -37,8 +37,8 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:poin
 .open #who{display:grid;grid-template-columns:repeat(6,1fr)}.open #who button{padding-bottom:8px}.open #who i{opacity:1}
 #who button[aria-pressed=true]{border-color:var(--red);color:var(--ink);font-weight:700}#who button[aria-pressed=true] i{opacity:1}
 #nav{flex:none;display:flex;background:var(--bar);color:var(--off);padding-bottom:env(safe-area-inset-bottom,0px)}
-#nav button{flex:1;height:58px;font-size:15px;font-weight:600;white-space:nowrap}#nav button:disabled{opacity:.35}#nav button[aria-pressed=true]{background:var(--on);color:var(--ink)}
-#nav em{font-style:normal;display:inline-block;min-width:22px;padding:0 6px;margin-left:5px;border-radius:11px;background:var(--red);color:#fff;font-size:13px;line-height:22px}
+#nav button{flex:1 1 auto;height:58px;padding:0 4px;font-size:15px;font-weight:600;white-space:nowrap}#nav button:disabled{opacity:.35}#nav button[aria-pressed=true]{background:var(--on);color:var(--ink)}
+#nav em{font-style:normal;display:inline-block;min-width:20px;padding:0 5px;margin-left:4px;border-radius:11px;background:var(--red);color:#fff;font-size:13px;line-height:22px}
 
 /* 보는 화면 */
 #view{position:absolute;inset:0;z-index:4;background:var(--g);display:flex;flex-direction:column}
